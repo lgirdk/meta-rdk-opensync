@@ -4,7 +4,8 @@ LIC_FILES_CHKSUM = "file://LICENSE;md5=df3f42ef5870da613e959ac4ecaa1cb8"
 
 inherit python3native
 
-SRCREV_core ?= "${AUTOREV}"
+# V_4.4.0.0
+SRCREV_core ?= "c27f6d0c5a5c1029af57cf7085b53dff490bebdb"
 
 OPENSYNC_DEFAULT_PROTOCOL ?= "https"
 OPENSYNC_DEFAULT_BRANCH ?= "osync_${PV}"

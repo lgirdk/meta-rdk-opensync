@@ -13,10 +13,11 @@ RDEPENDS:${PN} += "openvswitch libnl"
 inherit python3native
 inherit systemd
 
-SRCREV_core ?= "${AUTOREV}"
-SRCREV_platform ?= "${AUTOREV}"
-SRCREV_vendor ?= "${AUTOREV}"
-SRCREV_service-provider ?= "${AUTOREV}"
+# V_4.4.0.0
+SRCREV_core ?= "c27f6d0c5a5c1029af57cf7085b53dff490bebdb"
+SRCREV_platform ?= "767023fc3d81d72a3e3a958181a44662f6f3c6f3"
+SRCREV_vendor ?= "67158c4da6359f7d8605bb961e646394286815c0"
+SRCREV_service-provider ?= "c6940b6e588fc0465738d3f569d32349d311b403"
 
 OPENSYNC_DEFAULT_PROTOCOL ?= "https"
 OPENSYNC_DEFAULT_BRANCH ?= "osync_${PV}"
